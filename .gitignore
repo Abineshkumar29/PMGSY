@@ -1,0 +1,22 @@
+# Local dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python Cache and Models
+backend/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.joblib
+
+# Local Database and Data
+local_pmgsy_db.db
+pmgsy_dataset.csv
+
+# Temporary files and CLI
+ibmcloud.zip
+ibmcloud_cli/
+.gemini/
+.system_generated/
+*.log

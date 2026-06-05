@@ -1,0 +1,10 @@
+node_modules
+frontend/node_modules
+.git
+local_pmgsy_db.db
+pmgsy_dataset.csv
+*.zip
+*.log
+.gemini
+.system_generated
+ibmcloud_cli
